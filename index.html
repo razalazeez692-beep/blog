@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avant-garde // Dynamic Apparel Trends</title>
+    <!-- Importing elegant and trendy typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #fcfbf9;
+            --text-dark: #1a1a1a;
+            --text-muted: #666666;
+            --accent-color: #8a7a6e;
+            --border-color: #e5e0db;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        /* Custom Font Face assignments for an elegant, trendy intro */
+        .brand-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin: 0 0 10px 0;
+        }
+
+        .editorial-intro {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.3rem;
+            color: var(--accent-color);
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                grid-template-columns: 2fr 1fr;
+            }
+            .full-width {
+                grid-column: span 2;
+            }
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            border-bottom: 1px solid var(--text-dark);
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+
+        /* Seasonal Feature */
+        .hero-wrapper {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+            max-height: 500px;
+        }
+
+        /* Size Chart Table Styling */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        th {
+            font-family: 'Playfair Display', serif;
+            font-weight: bold;
+            text-align: left;
+            background-color: #f2ede9;
+            padding: 12px;
+            border-bottom: 2px solid var(--text-dark);
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        tr:hover {
+            background-color: #fdfefe;
+        }
+
+        /* Wardrobe Checklist Styling */
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .checklist-item input[type="checkbox"] {
+            appearance: none;
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            border: 1px solid var(--text-dark);
+            margin-right: 15px;
+            cursor: pointer;
+            position: relative;
+            transition: all 0.2s ease;
+        }
+
+        .checklist-item input[type="checkbox"]:checked {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+
+        .checklist-item input[type="checkbox"]:checked::after {
+            content: '✓';
+            position: absolute;
+            color: white;
+            font-size: 12px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .checklist-item input[type="checkbox"]:checked + span {
+            text-decoration: line-through;
+            color: var(--text-muted);
+        }
+
+        /* Newsletter Signup Form */
+        .newsletter-box {
+            background-color: #f2ede9;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+        }
+
+        .newsletter-box p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .form-input {
+            font-family: 'Montserrat', sans-serif;
+            padding: 12px;
+            border: 1px solid var(--accent-color);
+            background: transparent;
+            color: var(--text-dark);
+            outline: none;
+        }
+
+        .form-submit {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--text-dark);
+            color: white;
+            border: none;
+            padding: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .form-submit:hover {
+            background-color: var(--accent-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="brand-logo">Avant-Garde</h1>
+        <p class="editorial-intro">“Curating the intersection of timeless silhouettes and modern fluid aesthetics.”</p>
+        <p class="subtitle">Seasonal Trend Report // June 2026</p>
+    </header>
+
+    <main class="container">
+        
+        <!-- Left/Main Column: Seasonal Outfits & Size Index -->
+        <div class="main-content">
+            <section>
+                <h2 class="section-title">01. Seasonal Highlights</h2>
+                <div class="hero-wrapper">
+                    <!-- Highlighting modern capsule wardrobe aesthetics -->
+                    <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQB-tHmI-5fSQdVe_0EkwWSR4BIH5lJ7zkA9vMEhNnFmKq1RQOM8KddJpWE12ZC8IzY6Jz9fYwC1HXr5PE" alt="Earth-toned seasonal autumn and winter outfits arranged cleanly on a clothing rack" class="hero-image">
+                </div>
+                <p style="font-size: 0.95rem; color: var(--text-muted); font-style: italic;">
+                    Current Rotation: Monochromatic layering, rich earth tones, and structured minimalist staples designed to transition fluidly between settings.
+                </p>
+            </section>
+
+            <section style="margin-top: 50px;">
+                <h2 class="section-title">02. Global Size Conversions</h2>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Standard Index</th>
+                                <th>United States</th>
+                                <th>United Kingdom</th>
+                                <th>Europe</th>
+                                <th>Japan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>XS</strong></td>
+                                <td>0 - 2</td>
+                                <td>4 - 6</td>
+                                <td>32 - 34</td>
+                                <td>5 - 7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>S</strong></td>
+                                <td>4 - 6</td>
+                                <td>8 - 10</td>
+                                <td>36 - 38</td>
+                                <td>9 - 11</td>
+                            </tr>
+                            <tr>
+                                <td><strong>M</strong></td>
+                                <td>8 - 10</td>
+                                <td>12 - 14</td>
+                                <td>40 - 42</td>
+                                <td>13 - 15</td>
+                            </tr>
+                            <tr>
+                                <td><strong>L</strong></td>
+                                <td>12 - 14</td>
+                                <td>16 - 18</td>
+                                <td>44 - 46</td>
+                                <td>17 - 19</td>
+                            </tr>
+                            <tr>
+                                <td><strong>XL</strong></td>
+                                <td>16 - 18</td>
+                                <td>20 - 22</td>
+                                <td>48 - 50</td>
+                                <td>21 - 23</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <!-- Right/Sidebar Column: Essentials Checklist & Active Newsletter -->
+        <div class="sidebar">
+            <section style="margin-bottom: 50px;">
+                <h2 class="section-title">Capsule Staples</h2>
+                <ul class="checklist">
+                    <li class="checklist-item">
+                        <input type="checkbox" id="item1" checked>
+                        <span>Oversized Tailored Blazer</span>
+                    </li>
+                    <li class="checklist-item">
+                        <input type="checkbox" id="item2">
+                        <span>Heavyweight Cotton Boxy Tee</span>
+                    </li>
+                    <li class="checklist-item">
+                        <input type="checkbox" id="item3" checked>
+                        <span>Relaxed Straight-Leg Denim</span>
+                    </li>
+                    <li class="checklist-item">
+                        <input type="checkbox" id="item4">
+                        <span>Monochrome Knit Sweater</span>
+                    </li>
+                    <li class="checklist-item">
+                        <input type="checkbox" id="item5">
+                        <span>Minimalist Leather Chelsea Boots</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="newsletter-box">
+                <h3 style="font-family: 'Playfair Display', serif; font-size: 1.4rem; margin: 0 0 10px 0;">The Weekly Brief</h3>
+                <p>Gain early access to seasonal lookbooks, private capsule drops, and global style analysis.</p>
+                
+                <form class="form-group" action="#" method="POST" onsubmit="alert('Thank you for subscribing to Avant-Garde.'); return false;">
+                    <input type="text" class="form-input" placeholder="Your Name" required aria-label="First Name">
+                    <input type="email" class="form-input" placeholder="Email Address" required aria-label="Email Address">
+                    <button type="submit" class="form-submit">Subscribe</button>
+                </form>
+            </section>
+        </div>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Avant-Garde Journal. All Rights Reserved. Style Architecture.
+    </footer>
+
+</body>
+</html>
