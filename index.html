@@ -4,49 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avant-garde // Dynamic Apparel Trends</title>
-    <!-- Importing elegant and trendy typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Model Fashion Inspired Fonts: Cinzel for luxury headings, Lato for clean geometric body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:ital,wght@0,400;0,700;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
     
     <style>
+        /* ==========================================================================
+           Design System Tokens & Base Setup (Luxurious Warm Sand & Midnight Slate Theme)
+           ========================================================================== */
         :root {
-            --bg-color: #fcfbf9;
-            --text-dark: #1a1a1a;
-            --text-muted: #666666;
-            --accent-color: #8a7a6e;
-            --border-color: #e5e0db;
+            --bg-color: #fcfaf2;          /* Luxurious warm sand/cream backdrop */
+            --bg-card: #f5f0e1;           /* Tinted secondary background for container cards */
+            --text-dark: #1a2432;         /* Deep Obsidian Midnight Slate font color */
+            --text-muted: #4b5768;        /* Balanced Muted Charcoal for secondary typography */
+            --accent-color: #b48c46;      /* High-end Burnished Bronze/Gold for highlights */
+            --border-color: #e3d9c3;      /* Clean, soft framing borders matching the sand theme */
+            --danger-color: #962d2d;      /* Editorial deep crimson red for removals */
+            --success-color: #2c5e3b;     /* Deep forest green for active saves */
+            --subtle-blue-bg: #eae3cf;    /* Darker sandy tone for headers and section bars */
         }
 
         body {
-            font-family: 'Montserrat', sans-serif;
+            font-family: 'Lato', sans-serif;
             background-color: var(--bg-color);
-            color: var(--text-dark);
+            color: var(--text-dark); /* Updated deep typography base */
             margin: 0;
             padding: 0;
             line-height: 1.6;
         }
 
+        /* ==========================================================================
+           Typography & Header Branding
+           ========================================================================== */
         header {
             text-align: center;
             padding: 60px 20px 40px;
             border-bottom: 1px solid var(--border-color);
+            background-color: var(--subtle-blue-bg);
         }
 
-        /* Custom Font Face assignments for an elegant, trendy intro */
         .brand-logo {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cinzel', serif;
             font-size: 2.5rem;
             text-transform: uppercase;
-            letter-spacing: 4px;
+            letter-spacing: 6px;
             margin: 0 0 10px 0;
+            color: var(--text-dark); /* Slate logo */
         }
 
         .editorial-intro {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cinzel', serif;
             font-style: italic;
-            font-size: 1.3rem;
-            color: var(--accent-color);
+            font-size: 1.2rem;
+            color: var(--accent-color); /* Burnished Gold accent typography */
             max-width: 600px;
             margin: 0 auto 20px;
         }
@@ -54,10 +65,13 @@
         .subtitle {
             font-size: 0.85rem;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 3px;
             color: var(--text-muted);
         }
 
+        /* ==========================================================================
+           Grid Architecture & Layout Elements
+           ========================================================================== */
         .container {
             max-width: 1100px;
             margin: 0 auto;
@@ -77,17 +91,24 @@
         }
 
         .section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
+            font-family: 'Cinzel', serif;
+            font-size: 1.6rem;
             border-bottom: 1px solid var(--text-dark);
             padding-bottom: 10px;
             margin-bottom: 25px;
+            color: var(--text-dark);
+            letter-spacing: 2px;
         }
 
-        /* Seasonal Feature */
+        /* ==========================================================================
+           Media Components & Features
+           ========================================================================== */
         .hero-wrapper {
             position: relative;
             margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+            padding: 10px;
+            background-color: var(--bg-card);
         }
 
         .hero-image {
@@ -96,42 +117,55 @@
             display: block;
             object-fit: cover;
             max-height: 500px;
+            filter: sepia(0.15) contrast(1.02); /* Adjusted to beautifully match the warm sand theme */
         }
 
-        /* Size Chart Table Styling */
+        /* ==========================================================================
+           Size Chart & Data Tables
+           ========================================================================== */
         .table-responsive {
             overflow-x: auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            padding: 15px;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 15px;
+            margin-top: 5px;
             font-size: 0.9rem;
         }
 
         th {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cinzel', serif;
             font-weight: bold;
             text-align: left;
-            background-color: #f2ede9;
+            background-color: var(--subtle-blue-bg);
             padding: 12px;
             border-bottom: 2px solid var(--text-dark);
+            color: var(--text-dark);
+            letter-spacing: 1px;
         }
 
         td {
             padding: 12px;
             border-bottom: 1px solid var(--border-color);
+            color: var(--text-muted);
         }
 
         tr:hover {
-            background-color: #fdfefe;
+            background-color: var(--subtle-blue-bg);
         }
 
-        /* Wardrobe Checklist Styling */
+        /* ==========================================================================
+           Custom UI Components (Checklist)
+           ========================================================================== */
         .checklist {
             list-style: none;
-            padding: 0;
+            padding: 20px;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
         }
 
         .checklist-item {
@@ -139,6 +173,7 @@
             align-items: center;
             margin-bottom: 15px;
             font-size: 0.95rem;
+            color: var(--text-dark);
         }
 
         .checklist-item input[type="checkbox"] {
@@ -150,6 +185,7 @@
             margin-right: 15px;
             cursor: pointer;
             position: relative;
+            background-color: var(--bg-color);
             transition: all 0.2s ease;
         }
 
@@ -161,7 +197,7 @@
         .checklist-item input[type="checkbox"]:checked::after {
             content: '✓';
             position: absolute;
-            color: white;
+            color: var(--bg-color);
             font-size: 12px;
             top: 50%;
             left: 50%;
@@ -173,9 +209,11 @@
             color: var(--text-muted);
         }
 
-        /* Newsletter Signup Form */
+        /* ==========================================================================
+           Interactive Subscription Form
+           ========================================================================== */
         .newsletter-box {
-            background-color: #f2ede9;
+            background-color: var(--subtle-blue-bg);
             padding: 30px;
             text-align: center;
             border: 1px solid var(--border-color);
@@ -194,23 +232,28 @@
         }
 
         .form-input {
-            font-family: 'Montserrat', sans-serif;
+            font-family: 'Lato', sans-serif;
             padding: 12px;
-            border: 1px solid var(--accent-color);
-            background: transparent;
+            border: 1px solid var(--border-color);
+            background: var(--bg-color);
             color: var(--text-dark);
             outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .form-input:focus {
+            border-color: var(--accent-color);
         }
 
         .form-submit {
-            font-family: 'Montserrat', sans-serif;
+            font-family: 'Lato', sans-serif;
             background-color: var(--text-dark);
-            color: white;
+            color: var(--bg-color);
             border: none;
             padding: 12px;
             text-transform: uppercase;
             letter-spacing: 2px;
-            font-weight: 600;
+            font-weight: 700;
             cursor: pointer;
             transition: background 0.3s ease;
         }
@@ -219,12 +262,99 @@
             background-color: var(--accent-color);
         }
 
+        .form-submit:disabled {
+            background-color: #cbd5e1;
+            cursor: not-allowed;
+        }
+
+        /* ==========================================================================
+           Asynchronous Directory & CRUD Interactions
+           ========================================================================== */
+        .directory-list {
+            list-style: none;
+            padding: 15px;
+            margin: 15px 0 0 0;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+        }
+
+        .directory-member {
+            padding: 12px 0;
+            border-bottom: 1px dashed var(--border-color);
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .member-info {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .directory-member span.email-tag {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .inline-edit-input {
+            font-family: 'Lato', sans-serif;
+            font-size: 0.85rem;
+            padding: 6px;
+            margin: 2px 0;
+            border: 1px solid var(--border-color);
+            background: var(--bg-color);
+            width: 90%;
+            max-width: 250px;
+            color: var(--text-dark);
+        }
+
+        .inline-edit-input:focus {
+            border-color: var(--accent-color);
+            outline: none;
+        }
+
+        .action-cluster {
+            display: flex;
+            gap: 5px;
+        }
+
+        .action-link {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-family: 'Lato', sans-serif;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            padding: 5px;
+            transition: color 0.2s ease;
+        }
+
+        .action-link.edit-trigger:hover { color: var(--accent-color); }
+        .action-link.delete-trigger:hover { color: var(--danger-color); }
+        .action-link.save-trigger { color: var(--success-color); font-weight: 700; }
+
+        .status-msg {
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            font-style: italic;
+            font-weight: 700;
+        }
+
+        /* ==========================================================================
+           Global Page Footer
+           ========================================================================== */
         footer {
             text-align: center;
             padding: 40px 20px;
             font-size: 0.8rem;
             color: var(--text-muted);
             border-top: 1px solid var(--border-color);
+            background-color: var(--subtle-blue-bg);
             margin-top: 40px;
         }
     </style>
@@ -239,12 +369,10 @@
 
     <main class="container">
         
-        <!-- Left/Main Column: Seasonal Outfits & Size Index -->
         <div class="main-content">
             <section>
                 <h2 class="section-title">01. Seasonal Highlights</h2>
                 <div class="hero-wrapper">
-                    <!-- Highlighting modern capsule wardrobe aesthetics -->
                     <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQB-tHmI-5fSQdVe_0EkwWSR4BIH5lJ7zkA9vMEhNnFmKq1RQOM8KddJpWE12ZC8IzY6Jz9fYwC1HXr5PE" alt="Earth-toned seasonal autumn and winter outfits arranged cleanly on a clothing rack" class="hero-image">
                 </div>
                 <p style="font-size: 0.95rem; color: var(--text-muted); font-style: italic;">
@@ -305,9 +433,14 @@
                     </table>
                 </div>
             </section>
+
+            <section style="margin-top: 50px;">
+                <h2 class="section-title">03. Journal Directory</h2>
+                <div id="directoryStatus" class="status-msg">Synchronizing architecture database...</div>
+                <ul id="directoryList" class="directory-list"></ul>
+            </section>
         </div>
 
-        <!-- Right/Sidebar Column: Essentials Checklist & Active Newsletter -->
         <div class="sidebar">
             <section style="margin-bottom: 50px;">
                 <h2 class="section-title">Capsule Staples</h2>
@@ -336,13 +469,13 @@
             </section>
 
             <section class="newsletter-box">
-                <h3 style="font-family: 'Playfair Display', serif; font-size: 1.4rem; margin: 0 0 10px 0;">The Weekly Brief</h3>
+                <h3 style="font-family: 'Cinzel', serif; font-size: 1.3rem; margin: 0 0 10px 0; color: var(--text-dark); letter-spacing: 1px;">The Weekly Brief</h3>
                 <p>Gain early access to seasonal lookbooks, private capsule drops, and global style analysis.</p>
                 
-                <form class="form-group" action="#" method="POST" onsubmit="alert('Thank you for subscribing to Avant-Garde.'); return false;">
-                    <input type="text" class="form-input" placeholder="Your Name" required aria-label="First Name">
-                    <input type="email" class="form-input" placeholder="Email Address" required aria-label="Email Address">
-                    <button type="submit" class="form-submit">Subscribe</button>
+                <form class="form-group" id="newsletterForm">
+                    <input type="text" id="userName" class="form-input" placeholder="Your Name" required aria-label="First Name">
+                    <input type="email" id="userEmail" class="form-input" placeholder="Email Address" required aria-label="Email Address">
+                    <button type="submit" id="submitBtn" class="form-submit">Subscribe</button>
                 </form>
             </section>
         </div>
@@ -353,5 +486,172 @@
         &copy; 2026 Avant-Garde Journal. All Rights Reserved. Style Architecture.
     </footer>
 
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzth5fVhCtc0URI-5QKT7xJYf8Go03tJxh0OoqHdQPXBHiOrcU8doQqzL2xLRjbKmLS1A/exec';
+
+        const form = document.getElementById('newsletterForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const directoryList = document.getElementById('directoryList');
+        const directoryStatus = document.getElementById('directoryStatus');
+
+        function fetchSubscribers() {
+            fetch(scriptURL)
+                .then(response => response.json())
+                .then(response => {
+                    if (response.result === 'success') {
+                        directoryList.innerHTML = ''; 
+                        
+                        if (response.data.length === 0) {
+                            directoryStatus.innerText = 'The directory is currently empty.';
+                            return;
+                        }
+
+                        directoryStatus.innerText = `Active Global Curators (${response.data.length})`;
+                        
+                        response.data.forEach(sub => {
+                            const li = document.createElement('li');
+                            li.className = 'directory-member';
+                            
+                            li.innerHTML = `
+                                <div class="member-info" id="info-${sub.email}">
+                                    <strong class="name-display">${sub.name}</strong> 
+                                    <span class="email-tag">${sub.email}</span>
+                                </div>
+                                <div class="action-cluster" id="actions-${sub.email}">
+                                    <button class="action-link edit-trigger" onclick="toggleInlineEdit('${sub.name}', '${sub.email}')">Edit</button>
+                                    <button class="action-link delete-trigger" onclick="deleteSubscriber('${sub.email}', this)">Remove</button>
+                                </div>
+                            `;
+                            directoryList.appendChild(li);
+                        });
+                    } else {
+                        directoryStatus.innerText = 'Unable to parse directory metadata.';
+                    }
+                })
+                .catch(error => {
+                    console.error('Fetch Error:', error);
+                    directoryStatus.innerText = 'Failed to download subscriber roster.';
+                });
+        }
+
+        function toggleInlineEdit(name, email) {
+            const infoContainer = document.getElementById(`info-${email}`);
+            const actionContainer = document.getElementById(`actions-${email}`);
+
+            infoContainer.innerHTML = `
+                <input type="text" id="editName-${email}" class="inline-edit-input" value="${name}" required />
+                <input type="email" id="editEmail-${email}" class="inline-edit-input" value="${email}" required />
+            `;
+
+            actionContainer.innerHTML = `
+                <button class="action-link save-trigger" onclick="saveSubscriberUpdate('${email}', this)">Save</button>
+                <button class="action-link" onclick="fetchSubscribers()">Cancel</button>
+            `;
+        }
+
+        function saveSubscriberUpdate(oldEmail, buttonElement) {
+            const newName = document.getElementById(`editName-${oldEmail}`).value.trim();
+            const newEmail = document.getElementById(`editEmail-${oldEmail}`).value.trim();
+
+            if (!newName || !newEmail) {
+                alert('Fields cannot look blank.');
+                return;
+            }
+
+            buttonElement.disabled = true;
+            buttonElement.innerText = 'Saving...';
+
+            const payload = {
+                action: 'update',
+                oldEmail: oldEmail,
+                newName: newName,
+                newEmail: newEmail
+            };
+
+            fetch(scriptURL, {
+                method: 'POST',
+                mode: 'no-cors',
+                cache: 'no-cache',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            })
+            .then(() => {
+                alert('Subscriber directory configurations updated successfully.');
+                setTimeout(fetchSubscribers, 1500);
+            })
+            .catch(error => {
+                console.error('Update handling exception:', error);
+                alert('Network connection breakdown encountered while pushing modifications.');
+                fetchSubscribers();
+            });
+        }
+
+        function deleteSubscriber(email, buttonElement) {
+            if (!confirm(`Are you sure you want to remove entry associated with ${email}?`)) {
+                return;
+            }
+
+            buttonElement.disabled = true;
+            buttonElement.innerText = 'Removing...';
+
+            const payload = {
+                action: 'delete',
+                email: email
+            };
+
+            fetch(scriptURL, {
+                method: 'POST',
+                mode: 'no-cors',
+                cache: 'no-cache',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            })
+            .then(() => {
+                alert('Subscriber successfully removed from database configurations.');
+                setTimeout(fetchSubscribers, 1500);
+            })
+            .catch(error => {
+                console.error('Deletion transmission error:', error);
+                alert('Network connection error while dropping target entries.');
+                buttonElement.disabled = false;
+                buttonElement.innerText = 'Remove';
+            });
+        }
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'Subscribing...';
+
+            const formData = {
+                name: document.getElementById('userName').value,
+                email: document.getElementById('userEmail').value
+            };
+
+            fetch(scriptURL, {
+                method: 'POST',
+                mode: 'no-cors', 
+                cache: 'no-cache',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(formData)
+            })
+            .then(response => {
+                alert('Thank you for subscribing to Avant-Garde!');
+                form.reset();
+                setTimeout(fetchSubscribers, 1500);
+            })
+            .catch(error => {
+                console.error('Submission Error:', error);
+                alert('Something went wrong. Please try again.');
+            })
+            .finally(() => {
+                submitBtn.disabled = false;
+                submitBtn.innerText = 'Subscribe';
+            });
+        });
+
+        window.addEventListener('DOMContentLoaded', fetchSubscribers);
+    </script>
 </body>
 </html>
